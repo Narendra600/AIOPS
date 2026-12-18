@@ -1,1 +1,22 @@
+Here are key questions and answers from the last 45 minutes of the session:
 
+Q1: Why do we need a virtual environment for Python?
+A1: A virtual environment is needed to isolate Python project dependencies. Just like Java requires JVM, Python requires a virtual environment to execute code. It is especially useful when working on multiple projects to avoid dependency conflicts.
+
+Q2: What libraries were installed for the AIOPS project?
+A2: The libraries installed include Pandas (for data handling), NumPy (for numerical operations), Scikit-learn (for machine learning models), Tabulate (for tabular output formatting), Colorama (for colorful console output), and Matplotlib (for data visualization graphs).
+
+Q3: Why can we not directly put production logs into ChatGPT or open AI models?
+A3: Because production logs contain PII (Personally Identifiable Information) such as server names, user data, and sensitive system details. Sharing such data with external AI models is a security and compliance risk.
+
+Q4: How do we run the AIOPS Python scripts?
+A4: First, clone the code from GitHub using git clone. Then update the environment and install Python and virtual environment packages. Next, activate the virtual environment and install all required libraries. Finally, run the Python script using Python 3 command to analyze the logs.
+
+Q5: What do the log files contain and why are they important?
+A5: The log files contain entries like INFO, WARNING, and ERROR messages including things like CPU usage at 95%. These logs are around 1000 lines and represent continuous application activity. Manually reading them is difficult, so the AI script reads and analyzes them automatically to detect patterns and anomalies.
+
+Q6: What is the difference between traditional monitoring and AIOPS-based monitoring?
+A6: Traditional monitoring uses fixed rules (e.g., alert when CPU crosses 80%) and requires manual troubleshooting which can take 2 to 3 hours. AIOPS uses machine learning to detect patterns, predict issues before they happen, automate analysis, and reduce response time significantly.
+
+Q7: Who typically creates the ML models used in AIOPS?
+A7: ML models are created by Data Science or AIML engineers using Python. These pre-trained models can be imported and used in DevOps environments without building them from scratch.
