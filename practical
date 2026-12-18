@@ -1,0 +1,48 @@
+Here is the step-by-step practical guide for AIOPS as explained in the session:
+
+Step 1: Create EC2 Instance on AWS
+
+Login to AWS account
+Launch a new instance, name it "AIOPS-Project7"
+Select Ubuntu OS, T3 micro, 30GB storage
+Create a new key pair (e.g., AI-key1), download it
+Allow SSH and HTTP traffic
+Launch the instance
+Step 2: Connect to the Server
+
+Copy the public IP of the instance
+Open MobaXterm or any SSH tool
+Enter the public IP, select the downloaded key pair
+Login with username: ubuntu
+Run: sudo -i to become root user
+Step 3: Download the AIOPS Code
+
+Go to the GitHub repository shared in the session
+Run: git clone (paste the repo URL)
+This downloads all Python scripts and log files to your server
+Step 4: Setup Python Environment
+
+Update the system and install Python3
+Install virtual environment package
+Create virtual environment: python3 -m venv myenv
+Activate it: source myenv/bin/activate
+Install required libraries: pip install pandas numpy scikit-learn tabulate colorama matplotlib
+Step 5: Run the Log Analysis Script
+
+Navigate inside the cloned project folder: cd AIOPS-project
+List files using: ls
+You will see Python scripts and a log file (around 1000 lines with INFO, WARNING, ERROR entries)
+Run simple log analysis: python3 simpleloganalysis.py
+Output will show logs in colorful tabular format, with errors in red and warnings highlighted
+Step 6: Run Anomaly Detection Script
+
+Run: python3 aiops_log_analysis.py
+This uses machine learning (scikit-learn) to detect anomalies in the logs
+Output example: 923 normal entries, 77 anomalies detected
+Results are shown in a tabular format with severity scores, helping you prioritize which issues need immediate attention
+Step 7: View Output
+
+The scripts generate CSV files, PNG graph files, and colored log reports
+You can copy these output files to your local machine using SCP or upload them to a platform for visualization
+The graphs and tables can be integrated into a Grafana-style dashboard for a full AIOPS monitoring view
+This entire flow demonstrates how AI analyzes logs, detects anomalies, and helps operations engineers act proactively instead of reactively.
