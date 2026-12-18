@@ -20,3 +20,35 @@ A6: Traditional monitoring uses fixed rules (e.g., alert when CPU crosses 80%) a
 
 Q7: Who typically creates the ML models used in AIOPS?
 A7: ML models are created by Data Science or AIML engineers using Python. These pre-trained models can be imported and used in DevOps environments without building them from scratch.
+
+
+
+
+Here is a summary of what was explained in the session about ML Models and how AIOPS works:
+
+ML Models (Machine Learning Models):
+
+ML models are created by Data Science or AIML engineers using Python. These models are trained on historical data to recognize patterns and make predictions. The session highlighted that ready-made, pre-trained models are available through Python libraries, so you do not always need to build one from scratch. Key Python libraries discussed were:
+
+Pandas: for data handling and cleaning
+NumPy: for numerical operations
+Scikit-learn: a large library containing many ready-made ML algorithms and models
+Matplotlib: for data visualization and graphs
+Tabulate: to display output in tabular format
+Colorama: to color-code output (e.g., red for critical errors)
+The idea is that instead of sending your company logs to an external AI like ChatGPT (which is risky due to PII/sensitive data), you bring the ML model into your own environment and run it locally.
+
+How AIOPS Works:
+
+AIOPS stands for Artificial Intelligence for IT Operations. It uses AI and ML techniques to automate and optimize IT operations like monitoring, incident management, log analysis, and performance optimization.
+
+The process works like this:
+
+Collect logs and metrics from your infrastructure and applications continuously.
+Feed this data into ML models running in your local environment.
+The model analyzes patterns from historical and real-time data.
+It detects anomalies, meaning abnormal or suspicious behavior, before they cause major incidents.
+It presents findings in a clear format with color-coded severity levels and tabular summaries, so engineers can quickly identify and prioritize issues.
+A practical example shown in the session: a Python script read around 1000 lines of application logs, identified 77 anomalies out of 923 normal entries, color-coded errors and warnings, and displayed everything in a clean table. This allows operations engineers to focus only on what needs attention, rather than manually searching through thousands of log lines.
+
+In short, AIOPS gives existing monitoring tools a brain by adding AI-driven prediction and analysis capabilities.
